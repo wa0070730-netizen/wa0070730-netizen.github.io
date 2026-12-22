@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maria Abdullatif | Web Developer</title>
+<style>
+:root {
+  --teal: #0B6F82;
+  --green: #0A8254;
+  --gold: #825E0A;
+  --brown: #825025;
+  --dark: #10252a;
+  --light: #f4f9f8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.7;
+}
+nav {
+  background: var(--dark);
+  color: white;
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo { font-size: 21px; font-weight: bold; color: #45c6c2; }
+nav ul { display: flex; gap: 22px; list-style: none; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { color: #45c6c2; }
+.hero {
+  min-height: 570px;
+  padding: 70px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: linear-gradient(120deg,#0B6F82,#0A8254);
+  color: white;
+}
+.hero-content { max-width: 600px; }
+.hero h1 { font-size: clamp(38px,6vw,65px); line-height: 1.2; }
+.hero h2 { color: #d8eec9; margin: 15px 0; }
+.hero p { font-size: 17px; margin-bottom: 25px; }
+.profile {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 7px solid white;
+  object-fit: cover;
+  background: #ddd;
+}
+.btn {
+  display: inline-block;
+  background: white;
+  color: var(--teal);
+  padding: 11px 23px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 5px;
+}
+.btn:hover { background: #e2f3eb; }
+section { padding: 75px 9%; }
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: var(--teal);
+  margin-bottom: 35px;
+}
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: 17px;
+}
+.skills {
+  background: #e7f2ef;
+}
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 20px;
+}
+.skill {
+  background: white;
+  border-radius: 12px;
+  padding: 25px 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px #0000000d;
+  transition: .3s;
+}
+.skill:hover { transform: translateY(-7px); }
+.skill img { width: 55px; height: 55px; object-fit: contain; }
+.skill h3 { margin-top: 10px; color: var(--teal); }
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 950px;
+  box-shadow: 0 5px 20px #0000000c;
+  border-left: 5px solid var(--green);
+}
+.card h3 { color: var(--teal); margin-bottom: 8px; }
+.card ul { padding-left: 22px; margin-top: 12px; }
+.date { color: var(--brown); font-weight: bold; }
+.projects { background: #e7f2ef; }
+.contact {
+  background: linear-gradient(120deg,#0B6F82,#0A8254);
+  color: white;
+  text-align: center;
+}
+.contact .section-title { color: white; }
+.contact a { color: white; text-decoration: none; }
+.contact-info { margin: 12px; font-size: 17px; }
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+@media(max-width:700px) {
+  nav { flex-direction: column; gap: 10px; }
+  nav ul { gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .hero { flex-direction: column-reverse; text-align: center; padding: 55px 6%; }
+  .profile { width: 190px; height: 190px; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Maria.dev</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <h1>Hi, I'm Maria Abdullatif</h1>
+    <h2>Web Developer | Aspiring Software Developer</h2>
+    <p>
+      Passionate about developing web applications,
+      learning modern technologies and building
+      practical solutions through teamwork.
+    </p>
+    <a href="#projects" class="btn">View My Projects</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+
+  <!-- Temporary profile picture -->
+  <img class="profile"
+       src="https://placehold.co/400x400/0A8254/FFFFFF?text=Maria"
+       alt="Temporary profile picture of Maria">
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <p>
+      My name is <strong>Maria Abdullatif</strong> and I live
+      in Lahore, Pakistan. I am learning Advanced Web
+      Application Development at The Hunar Foundation,
+      FAASTI, Lahore.
+    </p>
+    <p>
+      I enjoy creating web applications, working with
+      databases, collaborating with teams and using
+      modern development tools to solve real-world problems.
+    </p>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skill-grid">
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+      <h3>HTML5</h3>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+      <h3>CSS3</h3>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+      <h3>JavaScript</h3>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+      <h3>Node.js</h3>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+      <h3>Git</h3>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite">
+      <h3>SQLite</h3>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education & Qualification</h2>
+  <div class="card">
+    <h3>Advanced Web Application Development</h3>
+    <p><strong>The Hunar Foundation</strong></p>
+    <p>Farouq Ahmed and Aftab Shamsi Institute (FAASTI)</p>
+    <p>Lahore, Pakistan</p>
+    <p class="date">July 2026 – December 2026</p>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <h2 class="section-title">My Projects</h2>
+
+  <div class="card">
+    <h3>01. Attendance System</h3>
+    <p>A web-based attendance management solution developed using HTML, CSS, JavaScript and Node.js.</p>
+    <ul>
+      <li>Developed an attendance system using HTML, CSS, JavaScript and Node.js.</li>
+      <li>Hosted the attendance client through Node.js, accessible to devices connected to the same Local Area Network (LAN).</li>
+      <li>Displayed attendance logging in real-time on the database and dedicated UI hosted by the Node.js service.</li>
+      <li>Performed CRUD operations on the SQLite database.</li>
+      <li>Collaborated as a team using Git commits and pushed changes to a remote GitHub repository.</li>
+      <li>Followed Agile methodology through sprints managed using GitHub Projects.</li>
+    </ul>
+    <p class="date">Technologies: HTML, CSS, JavaScript, Node.js, SQLite, Git, GitHub</p>
+  </div>
+
+  <div class="card">
+    <h3>02. Portfolio Website</h3>
+    <p>A personal portfolio website designed to showcase skills, qualifications and development projects.</p>
+    <ul>
+      <li>Used Generative AI with a structured prompt template.</li>
+      <li>Created prompts using Role, Task, Context, Constraints, Output and Verification.</li>
+      <li>Fine-tuned the AI-generated output to improve the website.</li>
+      <li>Deployed the final website using GitHub Pages.</li>
+    </ul>
+    <p class="date">Technologies: HTML, CSS, JavaScript, Generative AI, GitHub Pages</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Get In Touch</h2>
+  <p>Feel free to contact me for collaboration or opportunities.</p>
+  <p class="contact-info">📍 Lahore, Pakistan</p>
+  <p class="contact-info">📞
+    <a href="https://wa.me/923264090059" target="_blank">
+      +92-3264090059 (WhatsApp)
+    </a>
+  </p>
+  <p class="contact-info">✉️
+    <a href="mailto:wa0070730@gmail.com">
+      wa0070730@gmail.com
+    </a>
+  </p>
+  <a class="btn" href="mailto:wa0070730@gmail.com">Send Me an Email</a>
+</section>
+
+<footer>
+  <p>© 2026 Maria Abdullatif | All Rights Reserved</p>
+  <p>Designed with HTML, CSS & JavaScript</p>
+</footer>
+
+<script>
+  // Smooth navigation and current year
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function() {
+      document.querySelectorAll('nav a').forEach(a =>
+        a.style.color = 'white'
+      );
+      this.style.color = '#45c6c2';
+    });
+  });
+
+  document.querySelector('footer p').innerHTML =
+    `© ${new Date().getFullYear()} Maria Abdullatif | All Rights Reserved`;
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Maria Abdullatif - Web Developer Portfolio">
+<title>Maria Abdullatif | Portfolio</title>
+<style>
+:root {
+ --primary:#0B6F82;
+ --green:#0A8254;
+ --gold:#825E0A;
+ --brown:#825025;
+ --dark:#10272c;
+ --light:#f4f8f7;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:var(--light);
+ color:var(--dark);
+ line-height:1.7;
+}
+nav{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:18px 8%;background:var(--dark);
+ position:sticky;top:0;z-index:100;
+}
+.logo{font-size:23px;font-weight:bold;color:#43c6b1}
+nav ul{display:flex;gap:25px;list-style:none}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#43c6b1}
+.hero{
+ min-height:570px;padding:75px 9%;
+ background:linear-gradient(120deg,var(--primary),var(--green));
+ color:white;display:flex;align-items:center;
+ justify-content:space-between;gap:40px;
+}
+.hero-content{max-width:650px}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.2}
+.hero h2{color:#d8eec9;margin:15px 0}
+.hero p{margin-bottom:25px;font-size:17px}
+.profile{
+ width:260px;height:260px;object-fit:cover;
+ border-radius:50%;border:7px solid white;
+ background:#ddd;
+}
+.btn{
+ display:inline-block;padding:12px 25px;
+ border-radius:30px;background:white;
+ color:var(--primary);font-weight:bold;
+ text-decoration:none;margin:5px;
+}
+.btn:hover{background:#e1f3e9;transform:translateY(-3px)}
+section{padding:75px 9%}
+.heading{
+ text-align:center;color:var(--primary);
+ font-size:32px;margin-bottom:40px;
+}
+.about{text-align:center;max-width:850px;margin:auto;font-size:17px}
+.skills,.projects{background:#e7f1ee}
+.skill-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+ gap:22px;
+}
+.skill{
+ background:white;padding:25px 15px;
+ text-align:center;border-radius:14px;
+ box-shadow:0 5px 15px #0000000c;
+ transition:.3s;
+}
+.skill:hover{transform:translateY(-8px)}
+.skill img{height:60px;width:60px;object-fit:contain}
+.skill h3{color:var(--primary);margin-top:12px}
+.card{
+ max-width:950px;margin:20px auto;
+ background:white;padding:30px;
+ border-left:5px solid var(--green);
+ border-radius:12px;
+ box-shadow:0 5px 20px #0000000b;
+}
+.card h3{color:var(--primary);margin-bottom:10px;font-size:22px}
+.card ul{padding-left:23px;margin-top:12px}
+.card li{margin-bottom:7px}
+.date{color:var(--brown);font-weight:bold;margin-top:12px}
+.contact{
+ background:linear-gradient(120deg,var(--primary),var(--green));
+ color:white;text-align:center;
+}
+.contact .heading{color:white}
+.contact p{margin:12px}
+.contact a{color:white;text-decoration:none}
+.contact a:hover{text-decoration:underline}
+footer{
+ background:var(--dark);color:white;
+ padding:22px;text-align:center;
+}
+@media(max-width:700px){
+ nav{flex-direction:column;gap:12px}
+ nav ul{gap:13px;flex-wrap:wrap;justify-content:center}
+ .hero{flex-direction:column-reverse;text-align:center;padding:55px 6%}
+ .profile{width:190px;height:190px}
+ section{padding:55px 6%}
+ .heading{font-size:27px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">Maria.dev</div>
+ <ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#skills">Skills</a></li>
+  <li><a href="#education">Education</a></li>
+  <li><a href="#projects">Projects</a></li>
+  <li><a href="#contact">Contact</a></li>
+ </ul>
+</nav>
+
+<header class="hero" id="home">
+ <div class="hero-content">
+  <h1>Maria Abdullatif</h1>
+  <h2>Web Developer | Technology Enthusiast</h2>
+  <p>
+   Hello! I am Maria Abdullatif from Lahore, Pakistan.
+   I am passionate about web development, creating
+   practical applications and learning modern technologies.
+  </p>
+  <a href="#projects" class="btn">Explore My Work</a>
+  <a href="#contact" class="btn">Contact Me</a>
+ </div>
+
+ <img class="profile"
+ src="https://placehold.co/400x400/0A8254/FFFFFF?text=Maria"
+ alt="Maria Abdullatif temporary profile picture">
+</header>
+
+<section id="about">
+ <h2 class="heading">About Me</h2>
+ <div class="about">
+  <p>
+   I am Maria Abdullatif, residing in Lahore, Pakistan.
+   I am pursuing Advanced Web Application Development
+   at The Hunar Foundation, Farouq Ahmed and Aftab
+   Shamsi Institute (FAASTI).
+  </p>
+  <p>
+   My interests include frontend development, backend
+   development, database management and collaborative
+   software development.
+  </p>
+ </div>
+</section>
+
+<section class="skills" id="skills">
+ <h2 class="heading">My Technical Skills</h2>
+ <div class="skill-grid">
+
+  <div class="skill">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+   <h3>HTML5</h3>
+  </div>
+
+  <div class="skill">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+   <h3>CSS3</h3>
+  </div>
+
+  <div class="skill">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+   <h3>JavaScript</h3>
+  </div>
+
+  <div class="skill">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+   <h3>Node.js</h3>
+  </div>
+
+  <div class="skill">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+   <h3>Git</h3>
+  </div>
+
+  <div class="skill">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite">
+   <h3>SQLite</h3>
+  </div>
+
+ </div>
+</section>
+
+<section id="education">
+ <h2 class="heading">Education & Qualification</h2>
+ <div class="card">
+  <h3>Advanced Web Application Development</h3>
+  <p><strong>The Hunar Foundation</strong></p>
+  <p>Farouq Ahmed and Aftab Shamsi Institute (FAASTI)</p>
+  <p>Lahore, Pakistan</p>
+  <p class="date">July 2026 – December 2026</p>
+ </div>
+</section>
+
+<section class="projects" id="projects">
+ <h2 class="heading">My Projects</h2>
+
+ <div class="card">
+  <h3>01. Attendance System</h3>
+  <p>
+   A web-based attendance management solution
+   developed using HTML, CSS, JavaScript and Node.js.
+  </p>
+  <ul>
+   <li>Used HTML, CSS, JavaScript and Node.js to develop the solution.</li>
+   <li>Hosted the attendance client using Node.js, allowing devices connected to the same Local Area Network (LAN) to access it.</li>
+   <li>Displayed attendance logging in real-time on the database and dedicated UI hosted by the Node.js service.</li>
+   <li>Performed CRUD operations on the SQLite database.</li>
+   <li>Worked collaboratively as a team using Git commits and pushed changes to a remote GitHub repository.</li>
+   <li>Implemented Agile methodology by following sprints on GitHub Projects.</li>
+  </ul>
+  <p class="date">HTML | CSS | JavaScript | Node.js | SQLite | Git | GitHub</p>
+ </div>
+
+ <div class="card">
+  <h3>02. Portfolio Website</h3>
+  <p>
+   A personal portfolio website developed to present
+   professional information, skills and projects.
+  </p>
+  <ul>
+   <li>Used Generative AI with a structured prompt template.</li>
+   <li>Created prompts using Role, Task, Context, Constraints, Output and Verification.</li>
+   <li>Fine-tuned the AI-generated output before deployment.</li>
+   <li>Deployed the final website using GitHub Pages.</li>
+  </ul>
+  <p class="date">HTML | CSS | JavaScript | Generative AI | GitHub Pages</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="heading">Let's Connect!</h2>
+ <p>Have an opportunity or project in mind? Feel free to contact me.</p>
+ <p>📍 Lahore, Pakistan</p>
+ <p>📱 WhatsApp:
+  <a href="https://wa.me/923264090059" target="_blank">
+   +92-3264090059
+  </a>
+ </p>
+ <p>✉ Email:
+  <a href="mailto:wa0070730@gmail.com">
+   wa0070730@gmail.com
+  </a>
+ </p>
+ <a class="btn" href="mailto:wa0070730@gmail.com">Send Email</a>
+</section>
+
+<footer>
+ <p>© <span id="year"></span> Maria Abdullatif. All Rights Reserved.</p>
+ <p>Designed with HTML, CSS & JavaScript</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+document.querySelectorAll('nav a').forEach(link => {
+ link.addEventListener('click', () => {
+  document.querySelectorAll('nav a').forEach(item => {
+   item.style.color = "white";
+  });
+  link.style.color = "#43c6b1";
+ });
+});
+</script>
+
+</body>
+</html>
